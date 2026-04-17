@@ -12,12 +12,9 @@ Clean, fast and user-friendly admin panel built for managing a large educational
 
 - 📊 Comprehensive Dashboard with key metrics (Total Users, Podcasts, Quizzes)
 - 👥 User Management (view, filter, analytics)
-- 🎙️ Podcast Management
-- 📝 Quiz Management
 - 📈 Beautiful interactive charts:
   - User Growth (New Sign Ins + Subscribers)
   - Revenue Summary from Subscribers
-- 🔍 Advanced search and filtering
 - 🌙 Modern light design with excellent UX
 
 ## 🛠 Tech Stack
